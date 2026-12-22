@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@hugeicons/core-free-icons':
+        specifier: ^4.5.1
+        version: 4.5.1
       '@hugeicons/react':
         specifier: ^1.1.11
         version: 1.1.11(react@19.3.1)
@@ -149,6 +152,9 @@ packages:
 
   '@emotion/unitless@0.7.5':
     resolution: {integrity: sha512-OWORNpfjMsSSUBVrRBVGECkhWcULOAJz9ZW8uK9qgxD+87M7jHRcvh/A96XXNhXTLmKcoYSQtBEX7lHMO7YRwg==}
+
+  '@hugeicons/core-free-icons@4.5.1':
+    resolution: {integrity: sha512-tufgZAhqSRbGedE6mFWB1lCWwsYa+qnKty6k78H8wJ/fNaAlY64YqP5i8eT9Mnm1I/JJGNRg93ILRmgsgKEMYA==}
 
   '@hugeicons/react@1.1.11':
     resolution: {integrity: sha512-Y5Ric97LUUqLG90nGruzqRtmZqid1V2QvvCaTZ7bHRs8ahmHLBCVBPc01mhwNaGSiyuAwv33DMd9kkuKmHut3Q==}
@@ -974,6 +980,8 @@ snapshots:
   '@emotion/hash@0.8.0': {}
 
   '@emotion/unitless@0.7.5': {}
+
+  '@hugeicons/core-free-icons@4.5.1': {}
 
   '@hugeicons/react@1.1.11(react@19.3.1)':
     dependencies:
